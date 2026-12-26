@@ -77,12 +77,14 @@ dt{font-size:22px;font-weight:650;letter-spacing:-.02em;line-height:1.2}dd{color
 .invite .pill{margin-top:36px}
 footer{padding-block:48px}
 footer .wrap{display:flex;align-items:center;gap:24px 48px;flex-wrap:wrap;font-size:15px}
-.partner{display:flex;align-items:center;gap:20px;padding-left:48px;border-left:1px solid var(--line)}.partner b{font-weight:650}
-footer img{width:190px}footer a{margin-left:auto;line-height:44px}
+.partner{display:flex;align-items:center;gap:20px;padding-left:48px;border-left:1px solid var(--line)}
+footer img{width:190px}.partner img{width:92px;flex:none}.partner p{max-width:20em;text-wrap:balance}footer a{margin-left:auto;line-height:44px}
 
-@media(max-width:900px){
+@media(max-width:1250px){
   .partner{padding:24px 0 0;border-left:0;border-top:1px solid var(--line);width:100%}
   .partner~a{margin-left:0}
+}
+@media(max-width:900px){
   header{height:auto;min-height:min(calc(100svh - 56px),860px);padding-bottom:62vw}
   .ribbon{width:230vw;top:auto;bottom:4vw;right:-62vw}
   h1 img{width:100%}
