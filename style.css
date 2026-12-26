@@ -33,7 +33,9 @@ h1 img{width:min(52vw,720px)}
 .lead span{color:#7b8492;transition:color .35s}.lead span.on{color:var(--ink)}
 
 .quote{background:var(--navy);color:#fff;padding-top:var(--gap);overflow:clip}
-.quote blockquote{font-size:clamp(32px,5.4vw,70px);line-height:1.07;letter-spacing:-.035em;font-weight:650;text-wrap:balance}
+.quote p{font-size:clamp(20px,2.2vw,29px);line-height:1.38;letter-spacing:-.015em;max-width:32em;margin-top:clamp(20px,2vw,28px);text-wrap:pretty}
+.quote .statement+p{margin-top:clamp(32px,4vw,56px)}
+.quote .statement{max-width:none;margin:0;font-size:clamp(32px,5.4vw,70px);line-height:1.07;letter-spacing:-.035em;font-weight:650;text-wrap:balance}
 .quote img{width:116vw;max-width:none;margin:clamp(40px,5vw,72px) 0 -7vw -8vw}
 
 .belief{padding-block:var(--gap)}
