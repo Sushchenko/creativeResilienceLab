@@ -3,10 +3,6 @@
   const lead = document.querySelector('[data-light]');
   const ribbon = document.querySelector('.ribbon');
 
-  // Contact button: appears once <body data-contact="name@example.org"> is filled in.
-  const mail = document.body.dataset.contact, btn = document.getElementById('contact');
-  if (mail) { btn.href = 'mailto:' + mail; btn.textContent = mail; btn.hidden = false; }
-
   if (!calm) {
     // The opening statement darkens word by word as it is scrolled through.
     const words = lead.textContent.trim().split(/\s+/);

@@ -27,7 +27,6 @@ h1 img{width:min(52vw,720px)}
 .where{display:flex;flex-wrap:wrap;gap:0 1.4em;font-size:clamp(17px,1.6vw,21px);font-weight:600;margin-bottom:clamp(10px,1.3vw,18px)}
 .tag{font-size:clamp(17px,1.9vw,26px);line-height:1.25;letter-spacing:-.015em;margin-top:clamp(12px,1.5vw,22px)}
 .intro .pill{margin-top:clamp(20px,3vw,44px)}
-[hidden]{display:none!important}
 
 .lead{padding-block:var(--gap)}
 .lead p{font-size:clamp(26px,3.9vw,50px);line-height:1.18;letter-spacing:-.028em;font-weight:600;text-wrap:pretty}
@@ -54,6 +53,8 @@ ol .talk{grid-column:span 4;background:var(--orange)}
 .talk h3{font-size:clamp(32px,4.4vw,56px);letter-spacing:-.035em;line-height:1.04}
 .talk p{font-size:19px;font-weight:500;max-width:28em}.talk .at{font-weight:700}
 .film{background:var(--navy)!important;color:#fff}
+
+.join{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px;margin-top:36px;font-size:21px;line-height:1.35;font-weight:600;letter-spacing:-.015em}.join .pill{font-size:17px;letter-spacing:0}
 
 .purpose{padding-block:var(--gap)}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px clamp(32px,5vw,80px);margin-top:clamp(32px,4vw,56px);font-size:clamp(19px,1.7vw,22px);line-height:1.42}
