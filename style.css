@@ -77,8 +77,8 @@ dt{font-size:22px;font-weight:650;letter-spacing:-.02em;line-height:1.2}dd{color
 .invite .pill{margin-top:36px}
 footer{padding-block:48px}
 footer .wrap{display:flex;align-items:center;gap:24px 48px;flex-wrap:wrap;font-size:15px}
-.partner{display:flex;flex-wrap:wrap;align-items:center;gap:20px 36px;width:100%;padding-top:32px;border-top:1px solid var(--line)}
-footer img{width:190px}.partner img{width:92px;flex:none}.partner .studios{width:112px}.partner p{max-width:27em;text-wrap:balance}footer a{margin-left:auto;line-height:44px}
+.partner{display:flex;flex-wrap:wrap;align-items:center;gap:32px 64px;width:100%;padding-top:32px;border-top:1px solid var(--line)}
+footer img{width:190px}.partner .arts{width:150px}.partner .studios{width:118px}.partner .horska{width:380px}footer a{margin-left:auto;line-height:44px}
 
 @media(max-width:900px){
   header{height:auto;min-height:min(calc(100svh - 56px),860px);padding-bottom:62vw}
