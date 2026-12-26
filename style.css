@@ -78,7 +78,7 @@ dt{font-size:22px;font-weight:650;letter-spacing:-.02em;line-height:1.2}dd{color
 footer{padding-block:48px}
 footer .wrap{display:flex;align-items:center;gap:24px 48px;flex-wrap:wrap;font-size:15px}
 .partner{display:flex;flex-wrap:wrap;align-items:center;gap:32px 64px;width:100%;padding-top:32px;border-top:1px solid var(--line)}
-footer img{width:190px}.partner .arts{width:150px}.partner .studios{width:118px}.partner .horska{width:380px}footer a{margin-left:auto;line-height:44px}
+footer img{width:190px}.partner img{width:auto;height:80px;max-width:none}footer a{margin-left:auto;line-height:44px}
 
 @media(max-width:900px){
   header{height:auto;min-height:min(calc(100svh - 56px),860px);padding-bottom:62vw}
@@ -100,6 +100,7 @@ footer img{width:190px}.partner .arts{width:150px}.partner .studios{width:118px}
   ol li:nth-child(n){grid-column:span 6;min-height:0;padding:24px}
   ol .talk:nth-child(n){min-height:400px}.talk::before{background-size:auto 130%}
   dl{grid-template-columns:minmax(0,1fr)}dl div{padding:20px 0}
+  .partner{gap:28px 40px}.partner img{height:68px}.partner .horska{width:100%;height:auto}
   footer .wrap>p{width:100%}footer a{margin-left:0}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
