@@ -56,6 +56,9 @@ ol .talk{grid-column:span 4;background:var(--orange)}
 .talk p{font-size:19px;font-weight:500;max-width:28em}.talk .at{font-weight:700}
 ol li:nth-child(n+3){grid-column:span 6;min-height:320px}
 .film{background:var(--navy)!important;color:#fff}
+.film h3 a{text-decoration:none}.film h3 a::after{content:"";position:absolute;inset:0;border-radius:28px}
+.film h3 a:focus-visible{outline:0}.film h3 a:focus-visible::after{outline:3px solid var(--orange);outline-offset:-6px}
+.film .more{margin-top:20px;text-decoration:underline;text-underline-offset:.2em}.film{transition:background .2s}.film:hover{background:#173b61!important}
 
 .join{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px;margin-top:36px;font-size:21px;line-height:1.35;font-weight:600;letter-spacing:-.015em}.join .pill{font-size:17px;letter-spacing:0}
 
