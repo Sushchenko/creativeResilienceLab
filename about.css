@@ -17,3 +17,4 @@ footer .home{margin-left:0}
 .hosts article{padding:0 0 32px;overflow:clip;justify-content:flex-start;gap:0}
 .hosts article img{width:100%;aspect-ratio:1;object-fit:cover}
 .hosts h3{padding:28px 32px 0}.hosts p{padding:12px 32px 0}
+.hosts .credit{padding-top:16px;font-size:14px;color:#aab4c3}
