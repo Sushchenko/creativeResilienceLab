@@ -52,6 +52,7 @@ ol .talk{grid-column:span 4;background:var(--orange)}
 .talk::before{content:"";position:absolute;z-index:-1;inset:0;background:url(assets/ribbon-2.svg) 62% 38%/270% auto no-repeat}
 .talk h3{font-size:clamp(32px,4.4vw,56px);letter-spacing:-.035em;line-height:1.04}
 .talk p{font-size:19px;font-weight:500;max-width:28em}.talk .at{font-weight:700}
+ol li:nth-child(n+3){grid-column:span 3;min-height:320px}
 .film{background:var(--navy)!important;color:#fff}
 
 .join{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px;margin-top:36px;font-size:21px;line-height:1.35;font-weight:600;letter-spacing:-.015em}.join .pill{font-size:17px;letter-spacing:0}
@@ -83,9 +84,8 @@ footer img{width:190px}footer a{margin-left:auto;line-height:44px}
   .ribbon{width:230vw;top:auto;bottom:4vw;right:-62vw}
   h1 img{width:100%}
   .intro{padding-top:36px}.where{margin-bottom:18px}.tag{font-size:clamp(22px,3.4vw,28px);margin-top:22px}
-  ol li,ol .talk{grid-column:span 3;min-height:340px}ol .talk{grid-column:span 6;order:0}
-  ol li:first-child{grid-column:span 6;min-height:260px}ol li:last-child{grid-column:span 6;min-height:260px}
-  ol .film,ol li:nth-child(4){grid-column:span 3}
+  ol li:nth-child(n){grid-column:span 3;min-height:340px}
+  ol li:first-child,ol li:last-child{grid-column:span 6}ol li:last-child{min-height:260px}
   dl{grid-template-columns:repeat(2,minmax(0,1fr))}dl div:nth-last-child(-n+3){border-bottom:1px solid var(--line)}dl div:last-child{border:0}
 }
 @media(max-width:760px){
