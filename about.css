@@ -14,3 +14,6 @@ footer .home{margin-left:0}
 @media(max-width:760px){.about-intro img{width:170vw;margin-left:-30vw}}
 @media(max-width:560px){footer a:last-child{margin-left:0}}
 .hosts a{display:inline-block;padding-block:10px;margin-block:-10px;text-underline-offset:.2em}.hosts a:hover{color:var(--orange)}
+.hosts article{padding:0 0 32px;overflow:clip;justify-content:flex-start;gap:0}
+.hosts article img{width:100%;aspect-ratio:1;object-fit:cover}
+.hosts h3{padding:28px 32px 0}.hosts p{padding:12px 32px 0}
