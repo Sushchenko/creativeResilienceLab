@@ -49,7 +49,7 @@ ol li{grid-column:span 2;background:#fff;border-radius:28px;padding:28px;min-hei
 time{font-weight:600;font-size:17px}time b{display:block;font-size:clamp(84px,9vw,124px);line-height:.85;letter-spacing:-.06em;font-weight:650;margin:0 0 14px -4px}
 ol p{margin-top:8px}ol .at{font-weight:650;margin-top:16px}
 ol .talk{grid-column:span 4;background:var(--orange)}
-.talk::before{content:"";position:absolute;z-index:-1;inset:0;background:url(assets/ribbon-2.svg?v=2) 62% 38%/270% auto no-repeat}
+.talk::before{content:"";position:absolute;z-index:-1;inset:0;background:url(assets/ribbon-2.svg?v=3) 62% 38%/270% auto no-repeat}
 .talk h3{font-size:clamp(32px,4.4vw,56px);letter-spacing:-.035em;line-height:1.04}
 .talk p{font-size:19px;font-weight:500;max-width:28em}.talk .at{font-weight:700}
 ol li:nth-child(n+3){grid-column:span 3;min-height:320px}
