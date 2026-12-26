@@ -25,7 +25,7 @@ header{position:relative;overflow:clip;height:clamp(600px,calc(100svh - 56px),64
 .intro{position:relative;max-width:calc(1160px + 2*var(--gut));margin:auto;padding:clamp(14px,2.6vw,56px) var(--gut) 0}
 h1 img{width:min(52vw,720px)}
 .where{display:flex;flex-wrap:wrap;gap:0 1.4em;font-size:clamp(17px,1.6vw,21px);font-weight:600;margin-bottom:clamp(10px,1.3vw,18px)}
-.tag{font-size:clamp(17px,1.9vw,26px);line-height:1.25;letter-spacing:-.015em;margin-top:clamp(12px,1.5vw,22px);text-wrap:balance}
+.tag{font-size:clamp(17px,1.9vw,26px);line-height:1.25;letter-spacing:-.015em;margin-top:clamp(12px,1.5vw,22px)}
 .intro .pill{margin-top:clamp(20px,3vw,44px)}
 
 .lead{padding-block:var(--gap)}
@@ -57,13 +57,10 @@ ol li:nth-child(n+3){grid-column:span 6;min-height:320px}
 
 .join{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px;margin-top:36px;font-size:21px;line-height:1.35;font-weight:600;letter-spacing:-.015em}.join .pill{font-size:17px;letter-spacing:0}
 
-.near{margin-top:clamp(48px,6vw,80px)}
-.approach{padding-bottom:var(--gap)}
-.approach dl{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(36px,4.5vw,64px)}
-.approach dl div:nth-child(n){border:0;border-top:1px solid var(--line);padding:24px 12px 24px 0}
-.limits{font-size:clamp(21px,2.3vw,30px);line-height:1.25;letter-spacing:-.02em;font-weight:600;max-width:27em;margin-top:clamp(32px,4vw,56px);text-wrap:pretty}
+.purpose{padding-block:var(--gap)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px clamp(32px,5vw,80px);margin-top:clamp(32px,4vw,56px);font-size:clamp(19px,1.7vw,22px);line-height:1.42}
 
-.people{padding-block:var(--gap)}
+.people{padding-bottom:var(--gap)}
 .sub{font-size:clamp(19px,1.7vw,22px);line-height:1.4;color:var(--soft);max-width:36em;margin-top:20px}
 .hosts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:clamp(36px,4.5vw,64px)}
 .hosts article{background:var(--navy);color:#fff;border-radius:28px;padding:32px;min-height:260px;display:flex;flex-direction:column;justify-content:space-between;gap:32px}
@@ -72,7 +69,6 @@ dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 20px;margin-
 dl div{padding:28px 12px 32px 0;border-bottom:1px solid var(--line)}
 dl div:nth-last-child(-n+3){border:0}
 dt{font-size:22px;font-weight:650;letter-spacing:-.02em;line-height:1.2}dd{color:var(--soft);margin-top:6px}
-.group{margin-top:clamp(56px,7vw,96px)}.group+.sub{margin-top:12px}
 .note{color:var(--soft);margin-top:16px}
 
 .invite{background:var(--orange);padding-block:var(--gap)}
@@ -90,11 +86,11 @@ footer img{width:190px}footer a{margin-left:auto;line-height:44px}
   .intro{padding-top:36px}.where{margin-bottom:18px}.tag{font-size:clamp(22px,3.4vw,28px);margin-top:22px}
   ol li:nth-child(n){grid-column:span 3;min-height:340px}
   ol li:first-child{grid-column:span 6}
-  dl,.approach dl{grid-template-columns:repeat(2,minmax(0,1fr))}dl div:nth-last-child(-n+3){border-bottom:1px solid var(--line)}dl div:last-child{border:0}
+  dl{grid-template-columns:repeat(2,minmax(0,1fr))}dl div:nth-last-child(-n+3){border-bottom:1px solid var(--line)}dl div:last-child{border:0}
 }
 @media(max-width:760px){
   .links{display:none}
-  .cols,.hosts{grid-template-columns:minmax(0,1fr)}
+  .cols,.two,.hosts{grid-template-columns:minmax(0,1fr)}
   .hosts article{min-height:200px}
   .quote img{width:170vw;margin-left:-30vw}
 }
@@ -102,7 +98,7 @@ footer img{width:190px}footer a{margin-left:auto;line-height:44px}
   header{min-height:0;padding-bottom:88vw}.ribbon{width:310vw;right:-100vw;bottom:6vw}
   ol li:nth-child(n){grid-column:span 6;min-height:0;padding:24px}
   ol .talk:nth-child(n){min-height:400px}.talk::before{background-size:auto 130%}
-  dl,.approach dl{grid-template-columns:minmax(0,1fr)}dl div{padding:20px 0}
+  dl{grid-template-columns:minmax(0,1fr)}dl div{padding:20px 0}
   footer a{margin-left:0}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
