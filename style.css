@@ -118,3 +118,4 @@ nav .links,nav .pill,.lang{flex:none}
 @media(max-width:900px){nav .brand{white-space:normal;line-height:1.15;max-width:9.6em}.links a{padding:0 8px}}
 @media(max-width:560px){nav div{gap:12px}.lang{margin:0 -8px 0 -4px}nav .brand{font-size:15px}}
 @media(max-width:360px){nav div{gap:8px}nav .brand{font-size:13px}nav .pill.small{padding-inline:10px;font-size:13px}.lang summary{padding:0 6px}}
+.made{width:100%;color:var(--soft);font-size:14px}
