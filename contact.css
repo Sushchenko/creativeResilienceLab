@@ -1,0 +1,16 @@
+/* Contact page only; shared styles live in style.css */
+.contact{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:48px clamp(40px,6vw,96px);padding-block:clamp(48px,7vw,104px) var(--gap)}
+h1{font-size:clamp(44px,8vw,104px);line-height:.98;letter-spacing:-.045em;font-weight:650;text-wrap:balance}
+.contact .big{font-size:clamp(22px,2.2vw,29px);line-height:1.25;letter-spacing:-.022em;font-weight:600;margin-top:clamp(24px,3vw,44px);text-wrap:pretty}
+form{display:grid;gap:24px}
+label{display:grid;gap:8px;font-weight:600}
+input,textarea{width:100%;padding:13px 16px;border:1.5px solid #7b8492;border-radius:12px;background:#fff;color:var(--ink);font:inherit;font-weight:400}
+textarea{min-height:180px;resize:vertical}
+input:focus-visible,textarea:focus-visible{border-radius:12px;outline-offset:2px}
+.trap{position:absolute;left:-9999px}
+form button{border:0;font:inherit;font-weight:500;cursor:pointer;justify-self:start}form button[disabled]{opacity:.6;cursor:default}
+.privacy{font-size:15px;color:var(--soft)}
+.status{font-weight:600}.status:empty{display:none}.status.error{color:#a62b00}
+footer .home{margin-left:0}
+.contact+img{width:116vw;max-width:none;margin:0 0 -5vw -8vw}main{overflow:clip}
+@media(max-width:760px){.contact{grid-template-columns:minmax(0,1fr);padding-bottom:64px}.contact+img{width:170vw;margin-left:-30vw}}
