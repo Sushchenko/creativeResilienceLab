@@ -133,3 +133,5 @@ main:focus{outline:0}
 @media(max-width:360px){nav .links{gap:14px}}
 @media(max-width:760px) and (max-height:500px){nav{position:static}html{scroll-padding-top:0}}
 @media(min-width:561px){.made{text-align:right}}
+time small{font-size:.32em;letter-spacing:-.02em}
+.skip:not(:focus){opacity:0}
