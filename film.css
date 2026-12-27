@@ -1,6 +1,6 @@
 /* Event pages (film and workshop); shared styles live in style.css */
 .film-intro{background:var(--navy);color:#fff;padding-block:clamp(56px,7vw,104px) var(--gap)}
-.film-intro .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,330px);gap:48px clamp(40px,6vw,88px);align-items:center}
+.film-intro .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:48px clamp(40px,6vw,88px);align-items:center}
 .poster{width:100%;border-radius:20px;box-shadow:0 24px 70px rgb(0 0 0/.45)}
 .kind{font-size:clamp(17px,1.6vw,21px);font-weight:600}
 h1{font-size:clamp(44px,6.4vw,84px);line-height:.98;letter-spacing:-.045em;font-weight:650;text-wrap:balance;margin-top:clamp(16px,2vw,28px)}
