@@ -12,3 +12,4 @@ footer .home{margin-left:0}
 @media(max-width:760px){.person{display:block}.portrait{max-width:420px;margin-top:32px}}
 @media(max-width:360px){h1{font-size:40px}}
 .role a{text-underline-offset:.16em;text-decoration-thickness:1.5px}.role a:hover{color:#b94700}
+.bio .credit{font-size:15px;color:var(--soft)}
