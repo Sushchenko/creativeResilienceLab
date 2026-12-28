@@ -49,3 +49,4 @@ footer .home{margin-left:0}
 .talk-programme{padding-top:var(--gap)}.talk-programme h2{margin-bottom:clamp(32px,4vw,56px)}
 .row div>ul{margin-top:28px}
 @media(max-width:760px){.larger ul{grid-template-columns:minmax(0,1fr)}}
+.visit dd a,.facts a{text-underline-offset:.2em}.visit dd a:hover,.facts a:hover{color:#b94700}
