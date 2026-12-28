@@ -74,6 +74,7 @@ dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 20px;margin-
 dl div{padding:28px 12px 32px 0;border-bottom:1px solid var(--line)}
 dl div:nth-last-child(-n+3){border:0}
 dt{font-size:22px;font-weight:650;letter-spacing:-.02em;line-height:1.2}dd{color:var(--soft);margin-top:6px}
+dt a{display:inline-block;padding-block:9px;margin-block:-9px;text-underline-offset:.18em;text-decoration-thickness:1.5px}dt a:hover{color:#b94700}
 .note{color:var(--soft);margin-top:16px}
 
 .invite{background:var(--orange);padding-block:var(--gap)}
