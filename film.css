@@ -42,3 +42,10 @@ footer .home{margin-left:0}
 .steps li p{margin-top:0;font-size:19px;line-height:1.45}.steps li .who{margin-top:10px;font-weight:600}
 .steps .note{padding-top:clamp(24px,2.6vw,36px);border-top:1px solid var(--line);font-size:19px;color:var(--soft)}
 @media(max-width:760px){.steps li:nth-child(n){grid-template-columns:32px minmax(0,1fr)}.steps li>div{grid-column:2}}
+.larger ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 20px;margin-top:clamp(32px,4vw,56px)}
+.larger li{padding-top:20px;border-top:1px solid rgb(255 255 255/.35)}
+.larger h3{font-size:19px;letter-spacing:0;color:#ffb27d}
+.larger li p{margin-top:10px;font-size:clamp(26px,2.9vw,38px);line-height:1.12;letter-spacing:-.028em}
+.talk-programme{padding-top:var(--gap)}.talk-programme h2{margin-bottom:clamp(32px,4vw,56px)}
+.row div>ul{margin-top:28px}
+@media(max-width:760px){.larger ul{grid-template-columns:minmax(0,1fr)}}
