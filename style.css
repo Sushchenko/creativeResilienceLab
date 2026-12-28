@@ -76,6 +76,7 @@ dl div:nth-last-child(-n+3){border:0}
 dt{font-size:22px;font-weight:650;letter-spacing:-.02em;line-height:1.2}dd{color:var(--soft);margin-top:6px}
 dt a{display:inline-block;padding-block:9px;margin-block:-9px;text-underline-offset:.18em;text-decoration-thickness:1.5px}dt a:hover{color:#b94700}
 .note{color:var(--soft);margin-top:16px}
+.support{margin-top:clamp(28px,3.5vw,48px);padding-top:clamp(28px,3.5vw,48px);border-top:1px solid var(--line)}.support+dl{margin-top:0}dd a:hover{color:#b94700}
 
 .invite{background:var(--orange);padding-block:var(--gap)}
 .invite p{font-size:clamp(19px,1.7vw,22px);line-height:1.42;max-width:36em;margin-top:28px;font-weight:500}
