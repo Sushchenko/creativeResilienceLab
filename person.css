@@ -14,3 +14,4 @@ footer .home{margin-left:0}
 .role a{text-underline-offset:.16em;text-decoration-thickness:1.5px}.role a:hover{color:#b94700}
 .bio .credit{font-size:15px;color:var(--soft)}
 .portrait.small{max-width:280px}
+.photo{grid-area:1/2/3/3;margin:0}.photo img{display:block}.photo figcaption{font-size:15px;line-height:1.45;color:var(--soft);margin-top:12px}
