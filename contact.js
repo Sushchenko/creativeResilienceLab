@@ -10,7 +10,7 @@
     status.textContent = form.dataset.sending;
     let ok = false;
     try {
-      ok = (await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })).ok;
+      ok = (await fetch(form.action, { method: 'POST', body: JSON.stringify(Object.fromEntries(new FormData(form))), headers: { 'Content-Type': 'application/json', Accept: 'application/json' } })).ok;
     } catch {}
     if (ok) form.reset();
     else status.classList.add('error');
